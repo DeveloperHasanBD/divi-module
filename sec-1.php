@@ -10,7 +10,7 @@ function test_custom_element_initialize()
     {
 
         public $slug       = 'test_custom_element';
-        public $vb_support = 'partial';
+        public $vb_support = 'on';
 
         function init()
         {
